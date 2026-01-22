@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -25,3 +26,6 @@ Frontend integration
 Connect React frontend to Node.js API and display Eneba lookalike cards.
 Style
 Adjust layout so discount badge does not overlap game title, match Eneba store design.
+=======
+# eneba
+>>>>>>> 770550f742d28880b001e0abefaac7a01708e854
